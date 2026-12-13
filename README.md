@@ -63,9 +63,7 @@
 
 <div align="center">
 
-<a href="https://github.com/Daniel-Andrade-dev" target="_blank">
-  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="50"/>
-</a>
+
 &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/daniel-andrade-silva" target="_blank">
   <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="50"/>
