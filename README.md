@@ -18,7 +18,6 @@
 ---
 
 - 🌱 Aprofundando conhecimentos em **arquitetura back-end** e **bancos de dados SQL**
-- 🎨 Estudando **Vue.js** e **HTML e JavaScript**
 
 ---
 
