@@ -11,7 +11,7 @@
 - 👤 **Nome:** Daniel Andrade Silva
 - 📍 **Localização:** Presidente Prudente-SP, Brasil 🇧🇷
 - 💼 **Objetivo:** Desenvolvedor Back-End em Formação
-- 🧠 **Linguagens:** Python, Ruby, JavaScript, HTML
+- 🧠 **Linguagens:** Python, JavaScript, HTML
 - 🗄️ **Bancos de Dados:** SQLite3, MySQL
 - 🔧 **Ferramentas:** Flask, FastAPI, Vue.js, Git, Linux
 
@@ -34,7 +34,7 @@
 <div align="center">
 
 ### 🔙 Back-end
-<img src="https://skillicons.dev/icons?i=python,flask,fastapi,ruby" alt="Back-end Icons"/>
+<img src="https://skillicons.dev/icons?i=python,flask,fastapi" alt="Back-end Icons"/>
 
 ### 🎨 Front-end
 <img src="https://skillicons.dev/icons?i=html,js,vue" alt="Front-end Icons"/>
