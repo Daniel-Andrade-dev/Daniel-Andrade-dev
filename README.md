@@ -51,11 +51,11 @@
 
 ## 📚 Estudando Atualmente em Ordem de 1 a 5.
 
-2 -**Python + FastAPI**
-1 -**GO**
-3 -**MySQL**
-5 -**Vue.js**
-4 -**HTML e JavaScript**
+- **Python + FastAPI** 2
+- **GO** 1
+- **MySQL** 3
+- **Vue.js** 5 
+- **HTML e JavaScript** 4
 
 ---
 
