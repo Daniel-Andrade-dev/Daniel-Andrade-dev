@@ -52,6 +52,7 @@
 ## 📚 Estudando Atualmente
 
 - **Python + FastAPI**
+- **GO**
 - **MySQL**
 - **Vue.js**
 - **HTML e JavaScript**
