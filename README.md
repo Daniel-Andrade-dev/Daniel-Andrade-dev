@@ -49,13 +49,13 @@
 
 ---
 
-## 📚 Estudando Atualmente em Ordem de 1 a 5.
+## 📚 Estudando Atualmente.
 
-- **Python + FastAPI** 2
-- **GO** 1
-- **SQL** 3
-- **Vue.js** 5 
-- **HTML e JavaScript** 4
+- **Python + FastAPI** (Como segunda alternativa para APIs)
+- **GO** (Foco)
+- **SQL** 
+- **Vue.js**  
+- **HTML e JavaScript** 
 
 ---
 
