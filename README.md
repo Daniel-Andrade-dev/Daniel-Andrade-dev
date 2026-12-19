@@ -53,7 +53,7 @@
 
 - **Python + FastAPI** 2
 - **GO** 1
-- **MySQL** 3
+- **SQL** 3
 - **Vue.js** 5 
 - **HTML e JavaScript** 4
 
