@@ -12,7 +12,7 @@
 
 ## 🧑‍💻 Sobre Mim
 
-Sou desenvolvedor back-end em formação, focado em construir **APIs bem estruturadas**. Estou aprofundando meus conhecimentos em **arquitetura back-end** e **bancos de dados SQL**.
+Sou desenvolvedor back-end em formação, focado em construir **APIs**. Estou aprofundando meus conhecimentos em **arquitetura back-end** e **bancos de dados SQL**.
 
 | | |
 |---|---|
